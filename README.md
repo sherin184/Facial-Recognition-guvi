@@ -90,6 +90,3 @@ my_dataset/
 - Matplotlib / Seaborn (visualization)
 - Google Colab (development environment)
 
-## Author
-
-*(Your name here)*
